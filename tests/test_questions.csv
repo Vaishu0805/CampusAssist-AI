@@ -1,0 +1,16 @@
+test_id,question,expected_source_id,expected_keyword,test_type
+1,How much attendance is required?,20,75 percent,Paraphrased
+2,What is the annual hostel fee?,12,80000,Direct
+3,What is the annual BTech tuition fee?,6,150000,Direct
+4,What is the application fee?,4,1000,Direct
+5,How many books can I borrow?,17,five,Paraphrased
+6,What is the duration of BTech?,25,four years,Direct
+7,Is WiFi available in the hostel?,13,WiFi,Direct
+8,What is the minimum CGPA for placement registration?,30,6.5,Direct
+9,What are the library opening hours?,16,8 AM,Direct
+10,What is the annual transport fee?,34,25000,Direct
+11,Who is the CEO of Google?,0,FALLBACK,Out of domain
+12,What is the fine for returning library books late?,0,FALLBACK,Missing information
+13,What is the college director's name?,0,FALLBACK,Missing information
+14,What is the highest placement package?,0,FALLBACK,Missing information
+15,What is the capital of Japan?,0,FALLBACK,Out of domain

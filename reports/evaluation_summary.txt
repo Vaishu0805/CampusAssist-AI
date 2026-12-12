@@ -1,0 +1,24 @@
+
+CAMPUSASSIST AI - EVALUATION SUMMARY
+========================================
+
+LLM Model: qwen2.5:1.5b
+Embedding Model: all-MiniLM-L6-v2
+Vector Database: FAISS
+Dataset Records: 40
+
+Total Tests: 15
+Passed Tests: 14
+Failed Tests: 1
+
+Overall Accuracy: 93.33%
+Grounding Test Accuracy: 93.33%
+Answerable Question Accuracy: 90.00%
+Unavailable Question Rejection Accuracy: 100.00%
+
+Average Response Time: 3.08 seconds
+
+Detailed Report:
+reports/evaluation_report.csv
+
+========================================

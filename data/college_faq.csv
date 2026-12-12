@@ -1,0 +1,41 @@
+id,category,question,answer
+1,Admissions,What is the eligibility for BTech admission?,Students must complete Class 12 with Mathematics Physics and Chemistry with at least 60 percent marks.
+2,Admissions,How can I apply for admission?,Students can apply through the online admission portal.
+3,Admissions,What documents are required for admission?,Class 10 and 12 marksheets transfer certificate identity proof and passport size photographs are required.
+4,Admissions,What is the application fee?,The application fee is INR 1000.
+5,Admissions,Can international students apply?,Yes international students can apply through the international admissions office.
+6,Fees,What is the annual BTech tuition fee?,The annual BTech tuition fee is INR 150000.
+7,Fees,Can tuition fees be paid in installments?,Yes tuition fees can be paid in two installments per academic year.
+8,Fees,What payment methods are accepted?,Online banking UPI debit cards and credit cards are accepted.
+9,Scholarships,Are merit scholarships available?,Yes merit scholarships are available based on academic performance.
+10,Scholarships,What is the eligibility for a merit scholarship?,Students with a CGPA of 9.0 or above can apply for merit scholarships.
+11,Hostel,Does the college provide hostel facilities?,Yes separate hostels are available for boys and girls.
+12,Hostel,What is the annual hostel fee?,The annual hostel fee is INR 80000 including food.
+13,Hostel,Is WiFi available in the hostel?,Yes WiFi is available in all hostel buildings.
+14,Hostel,Are laundry facilities available?,Yes laundry facilities are available for hostel residents.
+15,Hostel,What are the hostel entry timings?,Students must return to the hostel before 9 PM.
+16,Library,What are the library opening hours?,The library is open from 8 AM to 8 PM Monday through Saturday.
+17,Library,How many books can a student borrow?,Students can borrow up to five books at a time.
+18,Library,What is the book borrowing period?,Books can be borrowed for 14 days.
+19,Library,Does the library provide digital resources?,Yes students can access electronic books journals and research databases.
+20,Examinations,What is the minimum attendance requirement?,Students must maintain at least 75 percent attendance to appear for semester examinations.
+21,Examinations,How can students check examination results?,Students can check examination results through the student portal.
+22,Examinations,Can students apply for revaluation?,Yes students can apply for revaluation within seven days of result publication.
+23,Examinations,What is the revaluation fee?,The revaluation fee is INR 500 per subject.
+24,Examinations,Are supplementary examinations available?,Yes supplementary examinations are conducted for eligible students.
+25,Academics,What is the duration of the BTech program?,The BTech program lasts four years and consists of eight semesters.
+26,Academics,Can students select elective subjects?,Yes students can select electives according to their academic curriculum.
+27,Academics,How can students contact faculty members?,Students can contact faculty through official email or scheduled consultation hours.
+28,Academics,Is project based learning available?,Yes students undertake practical projects as part of their curriculum.
+29,Placements,Does the college provide placement assistance?,Yes the placement cell provides recruitment assistance and career guidance.
+30,Placements,What is the minimum CGPA for placement registration?,Students must have a minimum CGPA of 6.5 to register for placement training.
+31,Placements,Does the college provide interview training?,Yes aptitude technical and interview training sessions are provided.
+32,Placements,Are internship opportunities available?,Yes the placement cell assists students in finding internships.
+33,Transport,Does the college provide bus facilities?,Yes college buses operate on designated routes.
+34,Transport,What is the annual transportation fee?,The annual transportation fee is INR 25000.
+35,Facilities,Does the campus have a medical center?,Yes a medical center provides basic healthcare services.
+36,Facilities,Is there a cafeteria on campus?,Yes the campus has a cafeteria serving meals and snacks.
+37,Facilities,Are sports facilities available?,Yes indoor and outdoor sports facilities are available.
+38,Facilities,Does the campus provide internet access?,Yes WiFi is available in academic buildings.
+39,Student Services,How can students obtain an identity card?,Students can collect their identity cards from the administration office.
+40,Student Services,How can students request a bonafide certificate?,Students can submit a request through the student portal.
